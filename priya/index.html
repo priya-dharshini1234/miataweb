@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Clinical Ultrasound – Home</title>
+
+<link rel="stylesheet" href="styles.css">
+
+</head>
+<body>
+
+<!-- =========================================== -->
+<!--                TOP NAVIGATION               -->
+<!-- =========================================== -->
+<header class="top-nav">
+    <div class="logo">
+        <img src="MIATA Logo.png" width="100 px">
+    </div>
+
+    <nav class="menu">
+        <div class="dropdown">
+            <a href="study.html" class="dropbtn">Study ▾</a>
+            <div class="dropdown-content">
+                <a href="ug.html">Undergraduate</a>
+                <a href="pg.html">Postgraduate</a>
+                <a href="online.html">Online Courses</a>
+                <a href="short-courses.html">Short Courses</a>
+            </div>
+        </div>
+
+        <a href="student-services.html">Student Services</a>
+        <a href="research.html">Research & Innovation</a>
+        <a href="faculties.html">Our Faculties</a>
+        <a href="about.html">About</a>
+    </nav>
+
+    <div class="right-links">
+        <a href="login.html">Login</a>
+        <a href="#">Students</a>
+        <a href="#">Staff</a>
+        <a href="#">Alumni</a>
+        <a href="#">🔍</a>
+    </div>
+</header>
+
+<!-- =========================================== -->
+<!--                 SUB NAVIGATION              -->
+<!-- =========================================== -->
+<nav class="sub-nav">
+    <a href="subjects.html">Subject areas</a>
+    <a href="courses.html">Courses A-Z</a>
+    <a href="apply.html">How to apply</a>
+    <a href="fees.html">Fees & Funding</a>
+    <a href="international.html">International</a>
+    <a href="experience.html">Student experience</a>
+    <a href="events.html">Postgraduate events</a>
+    <a href="offer-holders.html">Offer holders</a>
+    <a href="contact.html">Contact us</a>
+</nav>
+
+<!-- =========================================== -->
+<!--                 PAGE HEADING                -->
+<!-- =========================================== -->
+<main class="content">
+    <h1 class="left-bar-text">
+        <span class="miata-big">MIATA</span>
+        <span class="miata-small">- Medical Imaging Accredited Training Academy</span>                                                                                                                                                                                                                                                                                           
+    <h3 class="category">MIATA delivers a globally benchmarked diagnostic training experience through a hybrid teaching platform.</h3>
+
+    <h1 class="main-title">Medical Ultrasound- Master/Post graduate diploma</h1>
+    <hr>
+
+    <!-- ================= TAB BUTTONS ================= -->
+    <div class="tabs">
+        <a href="#" class="tab-btn active" data-tab="overview">Overview</a>
+        <a href="#" class="tab-btn" data-tab="teaching">Teaching & Modules</a>
+        <a href="#" class="tab-btn" data-tab="entry">Entry requirements</a>
+        <a href="#" class="tab-btn" data-tab="fees">Fees</a>
+        <a href="#" class="tab-btn" data-tab="careers">Careers</a>
+    </div>
+</main>
+
+<!-- ======================================================= -->
+<!-- ===================== TAB CONTENT ====================== -->
+<!-- ======================================================= -->
+
+<!-- ===================== OVERVIEW ========================= -->
+<section id="overview" class="tab-content active">
+
+    <div class="overview-section">
+
+        <div class="overview-left">
+
+            <h2 class="section-title">Overview</h2>
+
+            <div class="video-box">
+                <video width="100%" controls>
+                    <source src="videom.mp4" type="video/mp4">
+                </video>
+            </div>
+
+            <div class="overview-text">
+                <p>The Postgraduate Diploma in Medical Ultrasound is an advanced, competency-driven program designed to equip healthcare professionals with the theoretical knowledge, technical proficiency, and clinical judgment required for high-quality diagnostic sonography across diverse medical settings.</p>
+
+                <p>Through immersive modules in abdominal, obstetric, gynecological, vascular, musculoskeletal, and small parts imaging, learners gain mastery in image acquisition, interpretation, and reporting.</p>
+
+                <p>Learners engage in supervised placements, simulation labs, and case-based learning to develop diagnostic acumen.</p>
+
+                <p>This program is ideal for radiographers, physicians, and allied health professionals seeking to specialise in ultrasound.</p>
+            </div>
+        </div>
+
+        <!-- ========== KEY INFORMATION BOX ========== -->
+        <aside class="key-info-box">
+            <h3>Key Information</h3>
+
+            <p><strong>Course type:</strong> Certificate</p>
+            <p><strong>Delivery mode:</strong> In person</p>
+            <p><strong>Study mode:</strong> Part time</p>
+            <p><strong>Duration:</strong> PG Cert 1 year, PG Dip 1 year (60 credits RPL), MSc 1 year (120 credits RPL)</p>
+            <p><strong>Application status:</strong> Closed</p>
+            <p><strong>Start date:</strong> September 2026</p>
+
+            <button class="register-btn">Register for mailing list</button>
+        </aside>
+
+    </div>
+</section>
+
+<!-- ===================== OTHER TABS ========================= -->
+
+<section id="teaching" class="tab-content">
+    <h2 class="section-title">Teaching & Modules</h2>
+    <p>Content coming soon...</p>
+</section>
+
+<section id="entry" class="tab-content">
+    <h2 class="section-title">Entry Requirements</h2>
+    <p>Details will be added here.</p>
+</section>
+
+<section id="fees" class="tab-content">
+    <h2 class="section-title">Fees</h2>
+    <p>Fee information will be updated soon.</p>
+</section>
+
+<section id="careers" class="tab-content">
+    <h2 class="section-title">Careers</h2>
+    <p>Career paths and opportunities will appear here.</p>
+</section>
+
+<!-- =========================================== -->
+<!--                TAB SCRIPT                   -->
+<!-- =========================================== -->
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+
+    const tabs = document.querySelectorAll(".tab-btn");
+    const sections = document.querySelectorAll(".tab-content");
+
+    tabs.forEach(tab => {
+        tab.addEventListener("click", e => {
+            e.preventDefault();
+
+            tabs.forEach(t => t.classList.remove("active"));
+            sections.forEach(s => s.classList.remove("active"));
+
+            tab.classList.add("active");
+            document.getElementById(tab.dataset.tab).classList.add("active");
+        });
+    });
+
+});
+</script>
+
+</body>
+</html>
